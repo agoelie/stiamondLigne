@@ -1,0 +1,5 @@
+{
+  "name": "Digital Banking Platform",
+  "description": "A professional digital banking web application featuring user authentication, virtual cards, transfers, loan management, and an admin dashboard.",
+  "requestFramePermissions": []
+}
